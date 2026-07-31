@@ -3,9 +3,10 @@
 An Arch Linux / CachyOS user-session setup with Hyprland, Quickshell Dynamic Island, integrated media and control center, Kitty, Hyprlock, awww, pywal, Cava and Fastfetch
 
 ```bash
-git clone <your-repository-url>
-cd <repository-directory>
-bash install.sh
+git clone https://github.com/justAlves/dotfiles.git
+cd dotfiles
+chmod +x install.sh
+./install.sh
 ```
 
 The installer needs an active internet connection and `sudo`. It backs up replaced configuration folders under `~/.dotfiles-backup/`.
